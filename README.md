@@ -55,11 +55,19 @@ I used processed, publicly downloadable CPTAC-PDAC matrices from LinkedOmics (ht
     - The cache contains the original pre-QC count matrix used for the report. It was exported from the CZ CELLxGENE Census release 2025-11-08 using the primary breast cancer filter in the notebook. The sample contains 2,000 cells from each of 10 donors. The notebook verifies the release, filter and fingerprint of the selected cell IDs before analysis. On a supported system, the notebook can repeat the Census query when the cache is absent.
     - "biot6900_module8_assignment.ipynb" : completed notebook with results
 
+########################### END OF PART II ###########################
+
+########################### START OF PART III ###########################
+
 - Module 9: Clinical Data Analysis & Natural Language Processing
   - "module9_part3_assignment.ipynb" : completed notebook with results and my comments
        - The notebook uses numpy, pandas, scikit-learn, and matplotlib, plus the standard library. It needs no downloaded data or clinical NLP package.
 
 - Module 10: Medical Imaging AI
    - "biot6900_module10_assignment.ipynb" : completed notebook with results
-- Module 11:
-########################### END OF PART II ###########################
+     
+- Module 11: Multimodal Data Integration for Precision Medicine
+   - "biot6900_module11_assignment.ipynb" : completed notebook with results
+   - Reproducing the saved run: Run all cells from the top. For an offline run, place the companion `brca_multimodal_public.npz` beside this notebook (or in `data/`). With just the notebook, the loader downloads about 71 MB of source files, checks their SHA-256 hashes and rebuilds the public bundle in `data/`. Later runs can use that bundle. Canvas did not have data bundle, hence using the download to get the data as I had already done the synthetic data on the class session.
+     
+########################### END OF PART III ###########################
