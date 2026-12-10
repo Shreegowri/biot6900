@@ -17,7 +17,7 @@ Grader should theoretically be able to do:
 ########################### START OF PART I ###########################
 
 I selected pancreatic ductal adenocarcinoma (PDAC) because it is an aggressive cancer with substantial unmet need.
-I used processed, publicly downloadable CPTAC-PDAC matrices from LinkedOmics (https://linkedomics.org/data_download/CPTAC-PDAC/). So, it is OPEN data.
+I used processed, publicly downloadable CPTAC-PDAC matrices from [LinkedOmics](https://linkedomics.org/data_download/CPTAC-PDAC/). So, it is OPEN data.
 
 - Module 2: Multi-Omics Target Identification & Validation
    - "biot6900_module2_pdac_data_preparation.ipynb" : Since I selected Pancreatic Ductal Adenocarcinoma data, pulled required genomic, proteomics, transcriptomics data from https://linkedomics.org/data_download/CPTAC-PDAC/
@@ -69,5 +69,11 @@ I used processed, publicly downloadable CPTAC-PDAC matrices from LinkedOmics (ht
 - Module 11: Multimodal Data Integration for Precision Medicine
    - "biot6900_module11_assignment.ipynb" : completed notebook with results
    - Reproducing the saved run: Run all cells from the top. For an offline run, place the companion `brca_multimodal_public.npz` beside this notebook (or in `data/`). With just the notebook, the loader downloads about 71 MB of source files, checks their SHA-256 hashes and rebuilds the public bundle in `data/`. Later runs can use that bundle. Canvas did not have data bundle, hence using the download to get the data as I had already done the synthetic data on the class session.
-     
+
+- Module 12: Computational Analysis of Clinical Trial Data
+   - "biot6900_module12_assignment.ipynb" : completed notebook with results
+   - Disease: First-line metastatic pancreatic ductal adenocarcinoma (PDAC)
+   - The completed notebook contains Parts A–F, including the survival curves, treatment interaction, power calculation, registry query and accrual simulation. The four-page Word document explains the proposed comparison of NALIRIFOX and modified FOLFIRINOX
+   - Data: My portfolio ranked ERBB4 and BRSK2 at the gene level. I constructed an exploratory patient score from their measured pretreatment RNA in the public [PRINCE trial](https://github.com/ParkerICI/prince-trial-data/tree/c01cf276b1cef27e61f7349bccfac37c0c1d6ab7). The analysis includes 52 patients and 40 deaths. The ClinicalTrials.gov snapshot contains 376 US-site interventional records from the December 10, 2026 release. Trial size and recruitment are prospective estimates. 
+
 ########################### END OF PART III ###########################
