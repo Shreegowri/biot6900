@@ -76,4 +76,9 @@ I used processed, publicly downloadable CPTAC-PDAC matrices from [LinkedOmics](h
    - The completed notebook contains Parts A–F, including the survival curves, treatment interaction, power calculation, registry query and accrual simulation. The four-page Word document explains the proposed comparison of NALIRIFOX and modified FOLFIRINOX
    - Data: My portfolio ranked ERBB4 and BRSK2 at the gene level. I constructed an exploratory patient score from their measured pretreatment RNA in the public [PRINCE trial](https://github.com/ParkerICI/prince-trial-data/tree/c01cf276b1cef27e61f7349bccfac37c0c1d6ab7). The analysis includes 52 patients and 40 deaths. The ClinicalTrials.gov snapshot contains 376 US-site interventional records from the December 10, 2026 release. Trial size and recruitment are prospective estimates. 
 
+- portfolio_deliverable_3: Clinical AI and Precision Medicine
+  - "biot6900_portfolio_deliverable_3.ipynb": Supporting analysis integrating concepts from Modules 9–12.
+  - Run all cells from the portfolio3 folder using the existing biot6900 environment.
+  - The notebook reuses the public TCGA-BRCA dataset prepared in Module 11, if available. Otherwise, it automatically downloads and verifies the original public data sources and prepares the dataset locally.
+    
 ########################### END OF PART III ###########################
