@@ -1,0 +1,211 @@
+panel	held_out	competitor	donors	median_gap	positive_fraction
+id_caf	bassez_2021	tnk	30	0.818420371846391	1
+id_caf	bassez_2021	b	21	0.808306113948747	1
+id_caf	bassez_2021	myeloid	30	0.80719183833408	1
+id_caf	bassez_2021	endo	26	0.808340022301413	1
+id_caf	bassez_2021	mural	16	0.365528706045947	1
+id_caf	bassez_2021	epithelial	30	0.799467048096909	1
+id_caf	gao_2021	tnk	0		
+id_caf	gao_2021	b	0		
+id_caf	gao_2021	myeloid	2	0.642042328042328	1
+id_caf	gao_2021	endo	0		
+id_caf	gao_2021	mural	0		
+id_caf	gao_2021	epithelial	2	0.576855093376833	1
+id_caf	liu_2023	tnk	4	0.619346442922121	1
+id_caf	liu_2023	b	4	0.616876123913999	1
+id_caf	liu_2023	myeloid	3	0.67314300406799	1
+id_caf	liu_2023	endo	4	0.618132100734123	1
+id_caf	liu_2023	mural	4	0.216297109882894	1
+id_caf	liu_2023	epithelial	4	0.605365472555999	1
+id_caf	pal_2021	tnk	23	0.845373903205229	1
+id_caf	pal_2021	b	21	0.839133348224257	1
+id_caf	pal_2021	myeloid	29	0.798546511627907	1
+id_caf	pal_2021	endo	23	0.803409090909091	1
+id_caf	pal_2021	mural	14	0.67775742959457	1
+id_caf	pal_2021	epithelial	29	0.752092209159008	1
+id_caf	tietscher_2023	tnk	11	0.845585021485574	1
+id_caf	tietscher_2023	b	10	0.827085351335675	1
+id_caf	tietscher_2023	myeloid	11	0.811412550507133	1
+id_caf	tietscher_2023	endo	11	0.82952034169512	1
+id_caf	tietscher_2023	mural	11	0.335776726971472	1
+id_caf	tietscher_2023	epithelial	11	0.794943120800585	1
+id_tnk	bassez_2021	caf	30	0.607732205890101	1
+id_tnk	bassez_2021	b	21	0.561438953488372	1
+id_tnk	bassez_2021	myeloid	31	0.629474469672743	1
+id_tnk	bassez_2021	endo	26	0.631669453570352	1
+id_tnk	bassez_2021	mural	16	0.667006912275622	1
+id_tnk	bassez_2021	epithelial	31	0.696011159941683	1
+id_tnk	gao_2021	caf	0		
+id_tnk	gao_2021	b	0		
+id_tnk	gao_2021	myeloid	0		
+id_tnk	gao_2021	endo	0		
+id_tnk	gao_2021	mural	0		
+id_tnk	gao_2021	epithelial	0		
+id_tnk	liu_2023	caf	4	0.346944240663741	1
+id_tnk	liu_2023	b	4	0.310617734226643	1
+id_tnk	liu_2023	myeloid	3	0.356507401161701	1
+id_tnk	liu_2023	endo	4	0.337065468907033	1
+id_tnk	liu_2023	mural	4	0.364541090388838	1
+id_tnk	liu_2023	epithelial	4	0.36315637649933	1
+id_tnk	pal_2021	caf	23	0.362032085561497	1
+id_tnk	pal_2021	b	21	0.375332168065829	1
+id_tnk	pal_2021	myeloid	23	0.275474736374022	1
+id_tnk	pal_2021	endo	20	0.357170820499145	1
+id_tnk	pal_2021	mural	14	0.411194024898156	1
+id_tnk	pal_2021	epithelial	23	0.390056343101935	1
+id_tnk	tietscher_2023	caf	11	0.579054634745243	1
+id_tnk	tietscher_2023	b	10	0.358174187528849	1
+id_tnk	tietscher_2023	myeloid	11	0.377905016923775	1
+id_tnk	tietscher_2023	endo	11	0.539019893255701	1
+id_tnk	tietscher_2023	mural	11	0.596771766088274	1
+id_tnk	tietscher_2023	epithelial	11	0.601716738197425	1
+id_b	bassez_2021	caf	21	0.363399732172749	1
+id_b	bassez_2021	tnk	21	0.300008579219904	1
+id_b	bassez_2021	myeloid	21	0.362587819947043	1
+id_b	bassez_2021	endo	19	0.349395900755124	1
+id_b	bassez_2021	mural	13	0.354757686294945	1
+id_b	bassez_2021	epithelial	21	0.350298935298935	1
+id_b	gao_2021	caf	0		
+id_b	gao_2021	tnk	0		
+id_b	gao_2021	myeloid	0		
+id_b	gao_2021	endo	0		
+id_b	gao_2021	mural	0		
+id_b	gao_2021	epithelial	0		
+id_b	liu_2023	caf	4	0.173900743185008	1
+id_b	liu_2023	tnk	4	0.170182485541735	1
+id_b	liu_2023	myeloid	3	0.168967412642324	1
+id_b	liu_2023	endo	4	0.157848015346097	1
+id_b	liu_2023	mural	4	0.180675775121927	1
+id_b	liu_2023	epithelial	4	0.168262828792145	1
+id_b	pal_2021	caf	21	0.269652473588195	1
+id_b	pal_2021	tnk	21	0.289918699186992	1
+id_b	pal_2021	myeloid	21	0.238630233198193	1
+id_b	pal_2021	endo	18	0.271501501501501	1
+id_b	pal_2021	mural	13	0.302835180193671	1
+id_b	pal_2021	epithelial	21	0.234404510218464	1
+id_b	tietscher_2023	caf	10	0.228538636697204	1
+id_b	tietscher_2023	tnk	10	0.264582853649358	1
+id_b	tietscher_2023	myeloid	10	0.206352781531083	1
+id_b	tietscher_2023	endo	10	0.23902881875882	1
+id_b	tietscher_2023	mural	10	0.252126827879787	1
+id_b	tietscher_2023	epithelial	10	0.238803705888769	1
+id_myeloid	bassez_2021	caf	30	0.680471853075467	1
+id_myeloid	bassez_2021	tnk	31	0.602360944377751	1
+id_myeloid	bassez_2021	b	21	0.471849865951743	1
+id_myeloid	bassez_2021	endo	26	0.557693086434519	1
+id_myeloid	bassez_2021	mural	16	0.688406134851235	1
+id_myeloid	bassez_2021	epithelial	31	0.669665745162101	1
+id_myeloid	gao_2021	caf	2	0.784464646464646	1
+id_myeloid	gao_2021	tnk	0		
+id_myeloid	gao_2021	b	0		
+id_myeloid	gao_2021	endo	0		
+id_myeloid	gao_2021	mural	0		
+id_myeloid	gao_2021	epithelial	3	0.703138047138047	1
+id_myeloid	liu_2023	caf	3	0.263167848699764	1
+id_myeloid	liu_2023	tnk	3	0.253415776653551	1
+id_myeloid	liu_2023	b	3	0.17561052218296	1
+id_myeloid	liu_2023	endo	3	0.191139908807295	1
+id_myeloid	liu_2023	mural	3	0.269951690821256	1
+id_myeloid	liu_2023	epithelial	3	0.259318181818182	1
+id_myeloid	pal_2021	caf	29	0.610110663983903	1
+id_myeloid	pal_2021	tnk	23	0.651925650557621	1
+id_myeloid	pal_2021	b	21	0.662131649445082	1
+id_myeloid	pal_2021	endo	23	0.6233848602221	1
+id_myeloid	pal_2021	mural	14	0.652891018758594	1
+id_myeloid	pal_2021	epithelial	29	0.621543029081594	1
+id_myeloid	tietscher_2023	caf	11	0.582283122342863	1
+id_myeloid	tietscher_2023	tnk	11	0.586343109407966	1
+id_myeloid	tietscher_2023	b	10	0.49038492014148	1
+id_myeloid	tietscher_2023	endo	11	0.503549571603427	1
+id_myeloid	tietscher_2023	mural	11	0.646029461106361	1
+id_myeloid	tietscher_2023	epithelial	11	0.61003067114346	1
+id_endo	bassez_2021	caf	26	0.604727761844416	1
+id_endo	bassez_2021	tnk	26	0.769430185564775	1
+id_endo	bassez_2021	b	19	0.760454545454545	1
+id_endo	bassez_2021	myeloid	26	0.742751297954016	1
+id_endo	bassez_2021	mural	16	0.782588138312093	1
+id_endo	bassez_2021	epithelial	26	0.750941346764195	1
+id_endo	gao_2021	caf	0		
+id_endo	gao_2021	tnk	0		
+id_endo	gao_2021	b	0		
+id_endo	gao_2021	myeloid	0		
+id_endo	gao_2021	mural	0		
+id_endo	gao_2021	epithelial	0		
+id_endo	liu_2023	caf	4	0.40213407398737	1
+id_endo	liu_2023	tnk	4	0.427787479494573	1
+id_endo	liu_2023	b	4	0.443185291445825	1
+id_endo	liu_2023	myeloid	3	0.410002268846351	1
+id_endo	liu_2023	mural	4	0.440702897972492	1
+id_endo	liu_2023	epithelial	4	0.427839111877422	1
+id_endo	pal_2021	caf	23	0.65	1
+id_endo	pal_2021	tnk	20	0.676346477923829	1
+id_endo	pal_2021	b	18	0.667813505700104	1
+id_endo	pal_2021	myeloid	23	0.657916666666667	1
+id_endo	pal_2021	mural	14	0.686036954067544	1
+id_endo	pal_2021	epithelial	23	0.636245327426277	1
+id_endo	tietscher_2023	caf	11	0.632389643920106	1
+id_endo	tietscher_2023	tnk	11	0.798242600679282	1
+id_endo	tietscher_2023	b	10	0.784457684565611	1
+id_endo	tietscher_2023	myeloid	11	0.697706502979824	1
+id_endo	tietscher_2023	mural	11	0.724174224610906	1
+id_endo	tietscher_2023	epithelial	11	0.75804616547702	1
+id_mural	bassez_2021	caf	16	0.297701253422607	1
+id_mural	bassez_2021	tnk	16	0.911654434194792	1
+id_mural	bassez_2021	b	13	0.923921251348436	1
+id_mural	bassez_2021	myeloid	16	0.905295008912656	1
+id_mural	bassez_2021	endo	16	0.684721811002109	1
+id_mural	bassez_2021	epithelial	16	0.847955607448029	1
+id_mural	gao_2021	caf	0		
+id_mural	gao_2021	tnk	0		
+id_mural	gao_2021	b	0		
+id_mural	gao_2021	myeloid	0		
+id_mural	gao_2021	endo	0		
+id_mural	gao_2021	epithelial	0		
+id_mural	liu_2023	caf	4	0.332028694124536	1
+id_mural	liu_2023	tnk	4	0.694047058481523	1
+id_mural	liu_2023	b	4	0.686674224810306	1
+id_mural	liu_2023	myeloid	3	0.62975845410628	1
+id_mural	liu_2023	endo	4	0.370916240571994	1
+id_mural	liu_2023	epithelial	4	0.611933847174621	1
+id_mural	pal_2021	caf	14	0.52362079000767	1
+id_mural	pal_2021	tnk	14	0.760073833051475	1
+id_mural	pal_2021	b	13	0.760104395604396	1
+id_mural	pal_2021	myeloid	14	0.757068590307439	1
+id_mural	pal_2021	endo	14	0.685896401000719	1
+id_mural	pal_2021	epithelial	14	0.661172202675902	1
+id_mural	tietscher_2023	caf	11	0.311911759093164	1
+id_mural	tietscher_2023	tnk	11	0.819111089228012	1
+id_mural	tietscher_2023	b	10	0.815030968428666	1
+id_mural	tietscher_2023	myeloid	11	0.784890223085526	1
+id_mural	tietscher_2023	endo	11	0.486388172344158	1
+id_mural	tietscher_2023	epithelial	11	0.769581143685409	1
+id_epithelial	bassez_2021	caf	30	0.507650601304221	1
+id_epithelial	bassez_2021	tnk	31	0.502299063920298	1
+id_epithelial	bassez_2021	b	21	0.492004074357016	1
+id_epithelial	bassez_2021	myeloid	31	0.489332159577448	1
+id_epithelial	bassez_2021	endo	26	0.466567095080155	1
+id_epithelial	bassez_2021	mural	16	0.553601546632083	1
+id_epithelial	gao_2021	caf	2	0.695219900872075	1
+id_epithelial	gao_2021	tnk	0		
+id_epithelial	gao_2021	b	0		
+id_epithelial	gao_2021	myeloid	3	0.720363636363636	1
+id_epithelial	gao_2021	endo	0		
+id_epithelial	gao_2021	mural	0		
+id_epithelial	liu_2023	caf	4	0.326785836057237	1
+id_epithelial	liu_2023	tnk	4	0.328135588961197	1
+id_epithelial	liu_2023	b	4	0.324337797994604	1
+id_epithelial	liu_2023	myeloid	3	0.274873737373737	1
+id_epithelial	liu_2023	endo	4	0.322281627197212	1
+id_epithelial	liu_2023	mural	4	0.309734724166777	1
+id_epithelial	pal_2021	caf	29	0.666405124534524	1
+id_epithelial	pal_2021	tnk	23	0.704763427109974	1
+id_epithelial	pal_2021	b	21	0.670902017600343	1
+id_epithelial	pal_2021	myeloid	29	0.668968531468531	1
+id_epithelial	pal_2021	endo	23	0.670490956072351	1
+id_epithelial	pal_2021	mural	14	0.712146918739652	1
+id_epithelial	tietscher_2023	caf	11	0.602407638024076	1
+id_epithelial	tietscher_2023	tnk	11	0.643984465315189	1
+id_epithelial	tietscher_2023	b	10	0.675895777312589	1
+id_epithelial	tietscher_2023	myeloid	11	0.605396233039249	1
+id_epithelial	tietscher_2023	endo	11	0.608267561764795	1
+id_epithelial	tietscher_2023	mural	11	0.615954875100725	1

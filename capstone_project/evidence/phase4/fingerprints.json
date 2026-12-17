@@ -1,0 +1,10 @@
+{
+  "folds.tsv": {
+    "data_lines": 75,
+    "sha256": "802aac26a0f8b7f56e06a9f482641d95645d462173e71b98813dc98111f5aea5"
+  },
+  "splits.tsv": {
+    "data_lines": 14325,
+    "sha256": "56de4ca4f8a047d1898bcace4ce24d81c8dcaf39bcac49d7978a4eb28b9ac3d8"
+  }
+}
