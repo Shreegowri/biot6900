@@ -1,0 +1,48 @@
+{
+  "fu_cells.tsv.gz": {
+    "data_lines": 249379,
+    "sha256": "10b950b7466a011205877f8c3cd6d2000c03bc7ea58ebfacf6b60ca5d8306dca"
+  },
+  "fu_screen.tsv": {
+    "data_lines": 80,
+    "sha256": "cfba9008ff92c812e9dc02c96ebd8ebc126bbf8857f5d58289fa2325bda0dcbe"
+  },
+  "htan_screen.tsv": {
+    "data_lines": 70,
+    "sha256": "4426b89545c1700f6ebbe42adcb81a68d7b2601d5de211325813ee47bd20a272"
+  },
+  "nuclei.json": {
+    "sha256": "9137bff102acd42e7e51be85cd07d3527524a29bb8a0bdea306fc8e1017d2829"
+  },
+  "specimens.tsv": {
+    "data_lines": 94,
+    "sha256": "6258dc6a69bfd118e379475231f7ba6acc443e06b79c7a414af6848355678d63"
+  },
+  "supplement_sections.tsv": {
+    "data_lines": 281,
+    "sha256": "1987e84a658c604dd5ec952f04de386327c1d210ac7ab4b15a031d9c9874ef41"
+  },
+  "token_collisions.tsv": {
+    "data_lines": 105,
+    "sha256": "334faec69e32e063366f25fcd2b037de1b806148446b9811b614d24b36facd8b"
+  },
+  "wang_counts.tsv.gz": {
+    "data_lines": 270310,
+    "sha256": "f9e11502cd0b309810af14745095fb15b1a4f30d00f390f4ac74b396375dd3fb"
+  },
+  "wang_genes.tsv": {
+    "data_lines": 53282,
+    "sha256": "c042af2db7e7c6aea7a07b2ac428e458ecf1c7a22c571f167894735c1b7c7c03"
+  },
+  "wang_members.json": {
+    "sha256": "2fb11d9f709cdb76b57e043e3e6695b3732ef23d19e914b36dcb53c5ff0671d9"
+  },
+  "wang_sections.tsv": {
+    "data_lines": 281,
+    "sha256": "046d1c419436485b715c9435c7706ee277964b0c896ce2ecd55dfb2f1a9845bd"
+  },
+  "wang_spots.tsv.gz": {
+    "data_lines": 270310,
+    "sha256": "9a02c8a9859bf4e7506b9abe94828019b4f4f8dbe15d294188bcf3fad823fafc"
+  }
+}

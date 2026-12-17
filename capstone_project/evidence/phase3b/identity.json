@@ -1,0 +1,24 @@
+{
+  "cross_study_merges": 0,
+  "fu_verified_lineage_counts": 520,
+  "locked_trial": 955,
+  "new_pairs_admitted": 0,
+  "patient_identity_across_collections": "unresolvable from local identifiers",
+  "raw_token_collisions": [
+    {
+      "against": "qian_2020",
+      "against_distinct": 14,
+      "shared_literal_keys": 14,
+      "source": "Bordet specimen",
+      "source_distinct": 94
+    },
+    {
+      "against": "gao_2021",
+      "against_distinct": 4,
+      "shared_literal_keys": 3,
+      "source": "Bordet printed specimen",
+      "source_distinct": 94
+    }
+  ],
+  "wu_pairs": 19
+}

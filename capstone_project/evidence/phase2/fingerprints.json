@@ -1,0 +1,222 @@
+{
+  "bridge.json": {
+    "sha256": "5505ea881fe05abe4ee197000378739bb3c9f46102f462f226b07478df4c510b"
+  },
+  "bridge_contrasts.tsv": {
+    "data_lines": 10,
+    "sha256": "50c76464cf3c10f150551fc750e7ee0547e23b71ab65a214fdaadef0c2a89a3b"
+  },
+  "bridge_features.tsv": {
+    "data_lines": 50,
+    "sha256": "f4df9ddd9040535c5d28b576293c21bf5027c12557a4e3427e4c506dc9b19202"
+  },
+  "input.json": {
+    "sha256": "e942dc0843a16197796896ae1a50119835c0337ff14b344b7a5d7103c8796df7"
+  },
+  "nmf.json": {
+    "sha256": "243ef435697e986ebfcc5ecd1d4ed1ab3a8adfe29ab9cb85978e52460aabcc55"
+  },
+  "nmf_cells.tsv.gz": {
+    "data_lines": 28510,
+    "sha256": "5d033f047f7c227915cc7cdcf89aca40790d213a5a28f38aba6bc30a5bed7fa7"
+  },
+  "nmf_loadings.tsv": {
+    "data_lines": 600,
+    "sha256": "ea6be4c676c859d9bfcdbfc0df0291f289892aa6830de0a4c5a73e927b21273f"
+  },
+  "nmf_panels.tsv": {
+    "data_lines": 480,
+    "sha256": "9e4c4a6c34cc1b661554e60d639058376a55ce2c4efd6a6d31aa99724128ce29"
+  },
+  "nmf_patients.tsv": {
+    "data_lines": 83,
+    "sha256": "2cf68b5737ca2b88d690e3e00b8a9f09f67854e0a53d1a8e18e7942c09739b7e"
+  },
+  "nmf_stability.tsv": {
+    "data_lines": 24,
+    "sha256": "7c2017c3de4ce445ca782654cb08ac81e8c3ab2a7f585246d4e9c662510f99a5"
+  },
+  "nmf_studies.tsv": {
+    "data_lines": 6,
+    "sha256": "44ccc352f1a8c3cf6a6c828700433f93b3a3017bedf3c069cba4d25d05cad75c"
+  },
+  "nmf_training.tsv": {
+    "data_lines": 1624,
+    "sha256": "66a89e0c636c1a26ecc88c40bf3577f9171e3bca62070fc6e27c9b7237e33a7b"
+  },
+  "nmf_weights.tsv": {
+    "data_lines": 20,
+    "sha256": "cfab0cef4c4ee0db8f1a2ea7db838936614c8ed4f55c50f9ca219266e93d7ac1"
+  },
+  "pal.json": {
+    "sha256": "2762a338dce9b340d0241f6c798b06f0c1a5ea7be21365aade133efc1a74a77b"
+  },
+  "pal_cells.tsv": {
+    "data_lines": 4008,
+    "sha256": "363d682d10e304b5611532bd9077a7f1f02d11bf35b8280304c72e7b8515e1dc"
+  },
+  "pal_genes.tsv": {
+    "data_lines": 32355,
+    "sha256": "81550532f94e0a53cdb96d0ae0e5a9c04baaf1b0d5aaa6ccd5baba30fc9f19e6"
+  },
+  "pal_samples.tsv": {
+    "data_lines": 34,
+    "sha256": "acf7ed9fa377fd32e7564abd16c35d061f7b82401536cd956f09065639b1e9d3"
+  },
+  "primary/bridge.json": {
+    "sha256": "8e0a0a6df0aea3970b170d223c0576c9a69e989c50e622af0c336a87fb3e86e0"
+  },
+  "primary/bridge_contrasts.tsv": {
+    "data_lines": 10,
+    "sha256": "9f1c5dd02e2b1e2b55f64684a5cf1b3c4bf3ca0d245952de74a5a9be788f2b23"
+  },
+  "primary/bridge_features.tsv": {
+    "data_lines": 50,
+    "sha256": "b9bab9d7405239b79346bab4b8a392b6db77ac0e99fccac61c1ea2c3666b5421"
+  },
+  "primary/isolation.json": {
+    "sha256": "69821ff41856c34773fe3dd33a6f5e62ecb0aa146700a68029296826d43055b2"
+  },
+  "primary/nmf.json": {
+    "sha256": "998d647e637b9bec2878064d1103770de89cb58ce38e4f189699bfb4745c1746"
+  },
+  "primary/nmf_cells.tsv.gz": {
+    "data_lines": 28452,
+    "sha256": "feeaede4f9994cdf8dbef6645accc4d61b579725131e0b03045c4b2be43810ab"
+  },
+  "primary/nmf_loadings.tsv": {
+    "data_lines": 600,
+    "sha256": "63fd1e3bf96616854d04099779adb72c8e1404d5d98e133047cf288fd99ed3a6"
+  },
+  "primary/nmf_panels.tsv": {
+    "data_lines": 460,
+    "sha256": "2a235a5b3d5add844c1bbde2541f2837db4370556bd44c4e35b6539b949d0d82"
+  },
+  "primary/nmf_patients.tsv": {
+    "data_lines": 79,
+    "sha256": "a8f7e0334ffff493d67f0f012e582725580fb8f3e9814a01d4b17428ac68565a"
+  },
+  "primary/nmf_stability.tsv": {
+    "data_lines": 23,
+    "sha256": "a696ad09bddcae20f1130f4a2a36a6baa947af8d73306ee80bdbad35084677b2"
+  },
+  "primary/nmf_studies.tsv": {
+    "data_lines": 5,
+    "sha256": "06101467c773d85184b998929a8d086222192001d0232cc2cc58cd712cc838cc"
+  },
+  "primary/nmf_training.tsv": {
+    "data_lines": 1526,
+    "sha256": "5d67ebe1fec0a00b9d09c8edcef9220bb7bbc6ebf45662bc9d83ce70fcad9d06"
+  },
+  "primary/nmf_weights.tsv": {
+    "data_lines": 20,
+    "sha256": "9ae6268b794c158f98e5cce5645fd7bf52c5d55c1b1c20a9879d29ebfc96fe04"
+  },
+  "primary/qc_by_study.tsv": {
+    "data_lines": 5,
+    "sha256": "0409b94c9c650e2ae10a4b3630e663f8639323d5d834bb6d4cf6e4a7919791a4"
+  },
+  "primary/trajectory.json": {
+    "sha256": "31ae446a78e1afd43fb06c7d46cd5b934fe80f4772bb11f4030cda7ee58ffd96"
+  },
+  "primary/trajectory_agreement.tsv": {
+    "data_lines": 519,
+    "sha256": "42a1c2fa6766507e86604d721dce7ec7a637ed1594cc824bae990e7a0ef370b9"
+  },
+  "primary/trajectory_cells.tsv": {
+    "data_lines": 7498,
+    "sha256": "32763d1683fe9ad69bc35a80c52d75b25f1e208dee595ef63322bb069b65c717"
+  },
+  "primary/trajectory_genes.tsv": {
+    "data_lines": 1500,
+    "sha256": "08474804d95c9ef09b9ce573b8c6c95e0058dc346bf8999140624c2de66f8a2e"
+  },
+  "primary/trajectory_patients.tsv": {
+    "data_lines": 79,
+    "sha256": "45aa392aaef099ff94496dbc22dccbb873a8fe05946ca6a9733210572dd6cd34"
+  },
+  "primary/trajectory_stability.tsv": {
+    "data_lines": 8,
+    "sha256": "5cbd6db3ede71dd4e39aa8da58bc8b8ac190fe8a99c3707b44ead94945b802d0"
+  },
+  "primary/trajectory_studies.tsv": {
+    "data_lines": 5,
+    "sha256": "152ebc451f5fda8faa8b30f44bf5cf1ec4d9fbce20160da25c836f39499308a3"
+  },
+  "qc.json": {
+    "sha256": "e6322f8f7b96a459397017a1d6dfa80833f2c1565bdd2916ba4ea1af4de5f501"
+  },
+  "qc.tsv.gz": {
+    "data_lines": 448116,
+    "sha256": "00d0277b4c8f9cd2b76c905e8c75e163150d0561e0c7c86bbe9d839f88b3c121"
+  },
+  "qc_by_celltype.tsv": {
+    "data_lines": 330,
+    "sha256": "2f62673e601f53a0b3c2e90c28785a90b24275bf62b906eac3392e0207512082"
+  },
+  "qc_by_lineage.tsv": {
+    "data_lines": 40,
+    "sha256": "58b6904324200b79fc6e6490ddc90abebacf8d0b0f3ba52bb237cd4d90a83245"
+  },
+  "qc_by_patient.tsv": {
+    "data_lines": 92,
+    "sha256": "4aa6efdefd53be21f431e01afb5640a1237fe3144b572ca9a53a620831b9da97"
+  },
+  "qc_by_sample.tsv": {
+    "data_lines": 96,
+    "sha256": "5049bfcbd0962dc5a9da299d233039a29588caf8430e61d2beb89336ba811457"
+  },
+  "qc_by_study.tsv": {
+    "data_lines": 6,
+    "sha256": "031de383aabeddb098524531ac76386839a9e6fe649df49ec5ae0742e0d19bdd"
+  },
+  "qc_cutoffs.tsv": {
+    "data_lines": 96,
+    "sha256": "609efe0fdd47648317752ce5627ae5cb7464f63f11aa3f993e2b2b5df9ad73cb"
+  },
+  "qc_marker_agreement.tsv": {
+    "data_lines": 205,
+    "sha256": "9c89781b3b51f248c11f7ff962f7eca4472f294babd60e542687f56f0a3284db"
+  },
+  "select.json": {
+    "sha256": "da86fe58e08f2c7c1c795315ded9c76c0c8a202a5b32d5334ad717502010a85c"
+  },
+  "trajectory.json": {
+    "sha256": "44ee926bbbe5c8423cc8b474acd9805acc51b6f6732014cab65cf18a1618e463"
+  },
+  "trajectory_agreement.tsv": {
+    "data_lines": 602,
+    "sha256": "8da7053687867a310d14988d1b4c13f930facba7243026e3253ab0fff9e0a14b"
+  },
+  "trajectory_cells.tsv": {
+    "data_lines": 7556,
+    "sha256": "b4360a044e9a8d5058f1958b1d0731d525b47004d09c047801ae6f778a982105"
+  },
+  "trajectory_genes.tsv": {
+    "data_lines": 1500,
+    "sha256": "38d198debcc4d3d8e8fe817ad7e5b2471d2d785d5b87db0ee3d75761ad1e4d63"
+  },
+  "trajectory_patients.tsv": {
+    "data_lines": 83,
+    "sha256": "3316958f98fba340bdd5c9cb69e9126f4107c819c75e162bc5e358a8adb4672c"
+  },
+  "trajectory_stability.tsv": {
+    "data_lines": 9,
+    "sha256": "cc3aa1fd12428a8ee2438dc041fa6687dc10c114f5b096ad11dd9e3d8468f180"
+  },
+  "trajectory_studies.tsv": {
+    "data_lines": 6,
+    "sha256": "d984bb03749b1e15c5a317c703ad2118e274325574a03725c87bcb9fe7595ded"
+  },
+  "wang.json": {
+    "sha256": "6f5ca3cc0700fc767baa6d55109c527e5ef21e814c073994e004708bba5b6655"
+  },
+  "wang_examples.tsv": {
+    "data_lines": 240,
+    "sha256": "864c67b5ad682374d8ef4ced20aef360036a7c577947602c8dd8996355128495"
+  },
+  "wang_samples.tsv": {
+    "data_lines": 12,
+    "sha256": "803b6b3f8d0669443bab3440c97885c088aa31386d68a0cdf22574ba049152fd"
+  }
+}

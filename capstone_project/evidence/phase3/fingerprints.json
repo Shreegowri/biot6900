@@ -1,0 +1,101 @@
+{
+  "base.json": {
+    "sha256": "d8314abbf862e8e13f5e7452a9a600d0d0608744dcd79fb8033c508beea6d417"
+  },
+  "base_bulk.tsv.gz": {
+    "data_lines": 24,
+    "sha256": "280efe86891510ecf6355aae21a0e51174668a9f4b43b403b834bd3dda0d7506"
+  },
+  "base_cells.tsv.gz": {
+    "data_lines": 100064,
+    "sha256": "718fc701aa3c86b0c454f0349f7d9e16b533e2112c711375a4c55bd3fc64b45e"
+  },
+  "base_samples.tsv.gz": {
+    "data_lines": 26,
+    "sha256": "601ee223998fed9a41e539830d17d333ae6d1f549baaa9f8a6611061139c9fc8"
+  },
+  "base_sections.tsv.gz": {
+    "data_lines": 6,
+    "sha256": "8fa36f4649436159c87119946465b92d31b44047645263f463330a67a3c8b1e1"
+  },
+  "base_spots.tsv.gz": {
+    "data_lines": 15611,
+    "sha256": "a061a32f57c088f131a864405ac5c23a45cffba4fd6801546408811834cb2ab3"
+  },
+  "paired.json": {
+    "sha256": "152d15600ddcde8ebfcaa3151c7f64b7e2e87bad8335b29461bcbc23b331ae45"
+  },
+  "paired_correlations.tsv": {
+    "data_lines": 81,
+    "sha256": "4cf1f636b58aefbcee231813c003c018d0e133f7ae415015fc19cfcf7bd1f207"
+  },
+  "paired_influence.tsv": {
+    "data_lines": 1377,
+    "sha256": "12a8b133b9847996d204d4718c5a56a7675d9678e95785efba9a377f2b47db33"
+  },
+  "paired_tumors.tsv": {
+    "data_lines": 19,
+    "sha256": "20588a4841314baa371eca6f73fd1c7eca27534a89966e59780994a2def389fe"
+  },
+  "spatial.json": {
+    "sha256": "1c4cd23823d85bbd7d9c4802d4421e320b4f571b7666910e4db4308cda56b360"
+  },
+  "spatial_blocks.tsv": {
+    "data_lines": 201,
+    "sha256": "a84bea0c0c25d1a1eff5bb839f3829ffbe202da64fc1f523287bc6bad5dbb8eb"
+  },
+  "spatial_contrasts.tsv": {
+    "data_lines": 243,
+    "sha256": "0834525152b835e740956c4ebb7267515ef39d8a04f5abce3642910d50f1cf87"
+  },
+  "spatial_coordinates.tsv": {
+    "data_lines": 6,
+    "sha256": "8578ab1c1eee48a659d342b2e66af38d7392ebfaf7476b374d257e58fe567133"
+  },
+  "spatial_regions.tsv": {
+    "data_lines": 42,
+    "sha256": "fb940873232ca5c2e3459bd5867704a858c47c62000a03d9135f81a515e7cbcd"
+  },
+  "spatial_spots.tsv": {
+    "data_lines": 15611,
+    "sha256": "45722e2a73070b67f4e6a8532b6befab1bc9241bf4d33435b59339f4b545fee1"
+  },
+  "targets.json": {
+    "sha256": "52c62828034aac0214730e04b1336a774baf86828fb0bd1ec4b650b169d3f739"
+  },
+  "targets_coverage.tsv": {
+    "data_lines": 42,
+    "sha256": "af638c5462ff51f83a5923b1664f3e5877b86599b5814facf30fa5c2279c3025"
+  },
+  "targets_groups.tsv": {
+    "data_lines": 1008,
+    "sha256": "59bac3e82809a3831bb8f40bc077b92c81bca552b361220754e210eef72dc734"
+  },
+  "targets_specificity.tsv": {
+    "data_lines": 756,
+    "sha256": "3100ebb055364ef6655026e8741458e6edabf51350cc821e39e7451d4ad9e4b4"
+  },
+  "targets_state.tsv": {
+    "data_lines": 84,
+    "sha256": "871cff14c6ab189883d579bd154f53cb7c4dd689fc72adf8a139b52fdd34f115"
+  },
+  "targets_subtypes.tsv": {
+    "data_lines": 6,
+    "sha256": "5fc9c444bf74d9346ac5a946e3199c615172f8ed062fdd572f11d79a9fafd713"
+  },
+  "targets_summary.tsv": {
+    "data_lines": 496,
+    "sha256": "6573fd0bac6c7606d28d83f5ae3050f58d2b83bacba83c49ba20cc39c5a9afd2"
+  },
+  "trial.json": {
+    "sha256": "5bba681f98115c73f63f1132b1e706621799217a45a1bb81ebd52f7009ba179a"
+  },
+  "trial/expression.tsv.gz": {
+    "data_lines": 955,
+    "sha256": "0481fac8c418f535d10cabbcf328f5fb299bdb3332c0ca35a9b70e482218d933"
+  },
+  "trial/participants.tsv": {
+    "data_lines": 955,
+    "sha256": "d0c2d1cbf3d9c1ca9da8f22a9af31cfdba4728e076843fde573bbe8cb882aa6f"
+  }
+}

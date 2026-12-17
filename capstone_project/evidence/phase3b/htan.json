@@ -1,0 +1,240 @@
+{
+  "any_cell_or_nucleus": {
+    "cases": 37,
+    "samples": 57
+  },
+  "assay_entries": 61,
+  "bulk_flag": {
+    "cases": 33,
+    "samples": 48
+  },
+  "caf_support": {
+    "same_sample": {
+      "0": {
+        "both_assays_unique_cases": 4,
+        "both_same_sample": {
+          "cases": 4,
+          "samples": 4
+        },
+        "either": {
+          "cases": 31,
+          "samples": 43
+        },
+        "scRNA": {
+          "cases": 13,
+          "samples": 24
+        },
+        "snRNA": {
+          "cases": 22,
+          "samples": 23
+        }
+      },
+      "1": {
+        "both_assays_unique_cases": 4,
+        "both_same_sample": {
+          "cases": 4,
+          "samples": 4
+        },
+        "either": {
+          "cases": 30,
+          "samples": 42
+        },
+        "scRNA": {
+          "cases": 13,
+          "samples": 24
+        },
+        "snRNA": {
+          "cases": 21,
+          "samples": 22
+        }
+      },
+      "20": {
+        "both_assays_unique_cases": 4,
+        "both_same_sample": {
+          "cases": 4,
+          "samples": 4
+        },
+        "either": {
+          "cases": 29,
+          "samples": 41
+        },
+        "scRNA": {
+          "cases": 13,
+          "samples": 24
+        },
+        "snRNA": {
+          "cases": 20,
+          "samples": 21
+        }
+      },
+      "50": {
+        "both_assays_unique_cases": 4,
+        "both_same_sample": {
+          "cases": 3,
+          "samples": 3
+        },
+        "either": {
+          "cases": 28,
+          "samples": 40
+        },
+        "scRNA": {
+          "cases": 13,
+          "samples": 23
+        },
+        "snRNA": {
+          "cases": 19,
+          "samples": 20
+        }
+      }
+    },
+    "screen_eligible": {
+      "0": {
+        "both_assays_unique_cases": 4,
+        "both_same_sample": {
+          "cases": 4,
+          "samples": 4
+        },
+        "either": {
+          "cases": 23,
+          "samples": 32
+        },
+        "scRNA": {
+          "cases": 11,
+          "samples": 20
+        },
+        "snRNA": {
+          "cases": 16,
+          "samples": 16
+        }
+      },
+      "1": {
+        "both_assays_unique_cases": 4,
+        "both_same_sample": {
+          "cases": 4,
+          "samples": 4
+        },
+        "either": {
+          "cases": 22,
+          "samples": 31
+        },
+        "scRNA": {
+          "cases": 11,
+          "samples": 20
+        },
+        "snRNA": {
+          "cases": 15,
+          "samples": 15
+        }
+      },
+      "20": {
+        "both_assays_unique_cases": 4,
+        "both_same_sample": {
+          "cases": 4,
+          "samples": 4
+        },
+        "either": {
+          "cases": 21,
+          "samples": 30
+        },
+        "scRNA": {
+          "cases": 11,
+          "samples": 20
+        },
+        "snRNA": {
+          "cases": 14,
+          "samples": 14
+        }
+      },
+      "50": {
+        "both_assays_unique_cases": 4,
+        "both_same_sample": {
+          "cases": 3,
+          "samples": 3
+        },
+        "either": {
+          "cases": 21,
+          "samples": 30
+        },
+        "scRNA": {
+          "cases": 11,
+          "samples": 19
+        },
+        "snRNA": {
+          "cases": 14,
+          "samples": 14
+        }
+      }
+    }
+  },
+  "caf_totals": {
+    "scRNA": 14656,
+    "snRNA": 13965
+  },
+  "cohort": {
+    "cases": 39,
+    "samples": 70
+  },
+  "component_counts": {
+    "10xVisiumSpatialTranscriptomics-AuxiliaryFiles": 33,
+    "10xVisiumSpatialTranscriptomics-RNA-seqLevel1": 66,
+    "10xVisiumSpatialTranscriptomics-RNA-seqLevel2": 33,
+    "10xVisiumSpatialTranscriptomics-RNA-seqLevel3": 198,
+    "BulkDNALevel1": 110,
+    "BulkRNA-seqLevel1": 106,
+    "ImagingLevel2": 49,
+    "ScATAC-seqLevel1": 21,
+    "ScATAC-seqLevel2": 7,
+    "ScATAC-seqLevel3": 28,
+    "ScATAC-seqLevel4": 25,
+    "ScRNA-seqLevel1": 156,
+    "ScRNA-seqLevel2": 45,
+    "ScRNA-seqLevel3": 114,
+    "ScRNA-seqLevel4": 61
+  },
+  "either_plus_bulk": {
+    "cases": 31,
+    "samples": 43
+  },
+  "eligible": {
+    "cases": 23,
+    "samples": 32
+  },
+  "eligible_m_categories": {
+    "NA": 1,
+    "cM not applicable": 2,
+    "cM0": 29
+  },
+  "expression_pairing_authorized": false,
+  "m1_category": {
+    "cases": 0,
+    "samples": 0
+  },
+  "m1_sample": {
+    "cases": 2,
+    "samples": 2
+  },
+  "m1_sample_plus_bulk": {
+    "cases": 0,
+    "samples": 0
+  },
+  "prior_breast_treatment": {
+    "cases": 2,
+    "samples": 3
+  },
+  "processed_bulk_files": 0,
+  "publication_files": 1052,
+  "scRNA": {
+    "cases": 14,
+    "samples": 31
+  },
+  "scope": "Publication-linked HTA12 inventory only. Metadata flags do not establish accessible pairs.",
+  "snRNA": {
+    "cases": 27,
+    "samples": 30
+  },
+  "source_doi": "https://doi.org/10.1038/s43018-024-00773-6",
+  "treatment_none_plus_bulk": {
+    "cases": 25,
+    "samples": 35
+  }
+}

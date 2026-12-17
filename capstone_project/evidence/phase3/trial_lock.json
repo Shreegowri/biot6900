@@ -1,0 +1,68 @@
+{
+  "assays": {
+    "expression.tsv.gz": {
+      "data_lines": 955,
+      "sha256": "0481fac8c418f535d10cabbcf328f5fb299bdb3332c0ca35a9b70e482218d933"
+    },
+    "participants.tsv": {
+      "data_lines": 955,
+      "sha256": "d0c2d1cbf3d9c1ca9da8f22a9af31cfdba4728e076843fde573bbe8cb882aa6f"
+    }
+  },
+  "baseline_excluded": 32,
+  "clinical_models": [
+    "M1",
+    "M2",
+    "M3"
+  ],
+  "distinct_required_genes": 36,
+  "identity_sha256": "13eab06421496fe6d040a80c4dae4b1a7d46bfde84abf973e7980441aaebdcc4",
+  "patients": 955,
+  "profiles": 955,
+  "required_panels": [
+    "proliferation",
+    "immune",
+    "general_fibroblast",
+    "nmf_candidate"
+  ],
+  "retained_genes": [
+    "AEBP1",
+    "AURKA",
+    "BIRC5",
+    "CCNB1",
+    "CD3D",
+    "CD79A",
+    "COL10A1",
+    "COL11A1",
+    "COL12A1",
+    "COL1A1",
+    "COL1A2",
+    "COL3A1",
+    "COL5A1",
+    "COL5A2",
+    "COL6A3",
+    "COMP",
+    "CTHRC1",
+    "DCN",
+    "FBLN1",
+    "FN1",
+    "INHBA",
+    "LST1",
+    "LUM",
+    "MALAT1",
+    "MFAP4",
+    "MKI67",
+    "MMP11",
+    "MS4A1",
+    "MYBL2",
+    "PDGFRA",
+    "PDPN",
+    "POSTN",
+    "PTPRC",
+    "SPARC",
+    "SULF1",
+    "THBS2",
+    "TYROBP",
+    "VCAN"
+  ]
+}

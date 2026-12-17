@@ -1,0 +1,11 @@
+score	contrast	patients	caf_higher	p25	p50	p75
+nmf_score	CAF vs Epithelial	76	76	1.69853289	2.10465025	2.52739423
+nmf_score	CAF vs Immune	76	76	1.69584883	2.14031181	2.54243732
+nmf_score	CAF vs Mural	45	45	0.815855274	1.16548062	1.54135183
+nmf_score	CAF vs Endothelial	64	64	1.44243698	1.80896481	2.31033606
+nmf_score	CAF vs Myofibroblast	39	39	1.05756846	1.41983937	1.6967293
+marker_score	CAF vs Epithelial	76	76	1.4342629	1.79815132	2.2083173
+marker_score	CAF vs Immune	76	76	1.44020453	1.84354485	2.2536186
+marker_score	CAF vs Mural	45	45	0.754057978	1.06123453	1.46178527
+marker_score	CAF vs Endothelial	64	64	1.35787497	1.67128327	2.14304428
+marker_score	CAF vs Myofibroblast	39	39	0.96427889	1.23874221	1.57821075

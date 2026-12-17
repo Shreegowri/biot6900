@@ -1,0 +1,344 @@
+{
+  "assay_and_specificity": {
+    "availability": {
+      "fixed_marker": {
+        "genes": 13,
+        "hatzis_unique": 2,
+        "trial_complete": 10,
+        "trial_problems": [
+          "COL10A1",
+          "COL5A2",
+          "CTHRC1"
+        ],
+        "wu_bulk_unique": 13
+      },
+      "general_fibroblast": {
+        "genes": 6,
+        "hatzis_unique": 2,
+        "trial_complete": 6,
+        "trial_problems": [],
+        "wu_bulk_unique": 6
+      },
+      "immune": {
+        "genes": 6,
+        "hatzis_unique": 3,
+        "trial_complete": 6,
+        "trial_problems": [],
+        "wu_bulk_unique": 6
+      },
+      "nmf_candidate": {
+        "genes": 20,
+        "hatzis_unique": 4,
+        "trial_complete": 16,
+        "trial_problems": [
+          "COL10A1",
+          "COL5A2",
+          "CTHRC1",
+          "SPARC"
+        ],
+        "wu_bulk_unique": 20
+      },
+      "proliferation": {
+        "genes": 5,
+        "hatzis_unique": 2,
+        "trial_complete": 5,
+        "trial_problems": [],
+        "wu_bulk_unique": 5
+      }
+    },
+    "cells_reconciled": 28452,
+    "joint_coverage": {
+      "M2_candidates": {
+        "complete_profiles": 987,
+        "total_profiles": 987,
+        "unique_genes": 17
+      },
+      "M3_fixed": {
+        "complete_profiles": 956,
+        "total_profiles": 987,
+        "unique_genes": 30
+      },
+      "M3_nmf": {
+        "complete_profiles": 955,
+        "total_profiles": 987,
+        "unique_genes": 36
+      }
+    },
+    "m2_lists_overlap_with_nmf": [
+      "LUM"
+    ],
+    "specificity": [
+      {
+        "caf_higher": 76,
+        "contrast": "CAF vs Epithelial",
+        "p25": 1.6985328934270723,
+        "p50": 2.104650249010589,
+        "p75": 2.5273942311013844,
+        "patients": 76,
+        "score": "nmf_score"
+      },
+      {
+        "caf_higher": 76,
+        "contrast": "CAF vs Immune",
+        "p25": 1.6958488344238714,
+        "p50": 2.1403118102151915,
+        "p75": 2.5424373219707306,
+        "patients": 76,
+        "score": "nmf_score"
+      },
+      {
+        "caf_higher": 45,
+        "contrast": "CAF vs Mural",
+        "p25": 0.815855274473191,
+        "p50": 1.1654806157455972,
+        "p75": 1.5413518258116299,
+        "patients": 45,
+        "score": "nmf_score"
+      },
+      {
+        "caf_higher": 64,
+        "contrast": "CAF vs Endothelial",
+        "p25": 1.4424369829137322,
+        "p50": 1.8089648084897108,
+        "p75": 2.3103360577268823,
+        "patients": 64,
+        "score": "nmf_score"
+      },
+      {
+        "caf_higher": 39,
+        "contrast": "CAF vs Myofibroblast",
+        "p25": 1.0575684571013586,
+        "p50": 1.4198393657546158,
+        "p75": 1.6967292984393736,
+        "patients": 39,
+        "score": "nmf_score"
+      },
+      {
+        "caf_higher": 76,
+        "contrast": "CAF vs Epithelial",
+        "p25": 1.4342629006472296,
+        "p50": 1.7981513190016618,
+        "p75": 2.2083172999440035,
+        "patients": 76,
+        "score": "marker_score"
+      },
+      {
+        "caf_higher": 76,
+        "contrast": "CAF vs Immune",
+        "p25": 1.44020453067549,
+        "p50": 1.8435448538358754,
+        "p75": 2.2536185971273244,
+        "patients": 76,
+        "score": "marker_score"
+      },
+      {
+        "caf_higher": 45,
+        "contrast": "CAF vs Mural",
+        "p25": 0.7540579778099321,
+        "p50": 1.0612345349807828,
+        "p75": 1.4617852734375394,
+        "patients": 45,
+        "score": "marker_score"
+      },
+      {
+        "caf_higher": 64,
+        "contrast": "CAF vs Endothelial",
+        "p25": 1.357874969896661,
+        "p50": 1.6712832692443147,
+        "p75": 2.1430442820903206,
+        "patients": 64,
+        "score": "marker_score"
+      },
+      {
+        "caf_higher": 39,
+        "contrast": "CAF vs Myofibroblast",
+        "p25": 0.9642788899316477,
+        "p50": 1.2387422106653359,
+        "p75": 1.5782107525220344,
+        "patients": 39,
+        "score": "marker_score"
+      }
+    ]
+  },
+  "discovery": {
+    "cells": 421228,
+    "extra_myofibroblast": 22,
+    "is_caf": 30574,
+    "patients": 81,
+    "patients_by_minimum_cafs": {
+      "1": 79,
+      "100": 52,
+      "20": 76,
+      "50": 63
+    },
+    "qc_pass": 402445,
+    "selected_caf": 28452,
+    "studies": 5,
+    "supported_caf": 23899
+  },
+  "nmf": {
+    "eligible_cells": 28430,
+    "fixed_marker_rho": 0.985645933014354,
+    "groups": {
+      "primary": {
+        "attempted": 1,
+        "minimum": 1,
+        "passed": 1,
+        "qualifies": true
+      },
+      "rank": {
+        "attempted": 2,
+        "minimum": 1,
+        "passed": 2,
+        "qualifies": true
+      },
+      "restart": {
+        "attempted": 2,
+        "minimum": 1,
+        "passed": 2,
+        "qualifies": true
+      },
+      "study": {
+        "attempted": 5,
+        "minimum": 4,
+        "passed": 5,
+        "qualifies": true
+      },
+      "subsample": {
+        "attempted": 10,
+        "minimum": 8,
+        "passed": 10,
+        "qualifies": true
+      }
+    },
+    "passes": true,
+    "primary": {
+      "anchor_cosine": 0.5944862639303363,
+      "anchor_hits": 11,
+      "biological": true,
+      "component": 4,
+      "converged": true,
+      "cosine": 1.0,
+      "empty_components": 0,
+      "features": 600,
+      "fit": "primary_4_41",
+      "held_out_study": "",
+      "iterations": 345,
+      "jaccard": 1.0,
+      "kind": "primary",
+      "minimum": 20,
+      "n_cells": 3434,
+      "passed": true,
+      "rank": 4,
+      "relative_error": 0.5515485122992277,
+      "remodeling_hits": 6,
+      "sampling_seed": 41,
+      "seed": 41,
+      "shared": 20,
+      "supported_genes": 8226,
+      "train_patients": 76,
+      "train_studies": 5,
+      "warning": false
+    },
+    "sensitivity": [
+      {
+        "cosine": 0.9924788108931087,
+        "kind": "minimum50",
+        "passed": true,
+        "shared": 19,
+        "train_patients": 63
+      },
+      {
+        "cosine": 0.9811257577283331,
+        "kind": "supported",
+        "passed": true,
+        "shared": 18,
+        "train_patients": 73
+      },
+      {
+        "cosine": 0.9966785439331003,
+        "kind": "expanded",
+        "passed": true,
+        "shared": 19,
+        "train_patients": 76
+      }
+    ],
+    "study_omitted_rho": 0.9716746411483254
+  },
+  "prior_to_quarantine": {
+    "nmf_passes": true,
+    "nmf_shared_panel_genes": 20,
+    "trajectory_passes": false
+  },
+  "source_checks": {
+    "pal": {
+      "atlas_genes": 37389,
+      "caf": 1832,
+      "cells": 4008,
+      "ensembl_differences": 1397,
+      "ensembl_genes": 32355,
+      "ensembl_nonzero_union": 5034881,
+      "joint_differences": 0,
+      "joint_genes": 22367,
+      "joint_genes_detected": 17991,
+      "joint_nonzero_union": 4856105,
+      "joint_umi_atlas": 15729311,
+      "joint_umi_source": 15729311,
+      "mismatching_ensembl_genes": 36,
+      "mismatching_joint_cells": 0,
+      "mismatching_joint_genes": 0,
+      "patients": 32,
+      "source_genes": 33538,
+      "specimens": 34
+    },
+    "wang": {
+      "author_donors": 11,
+      "cells": 26888,
+      "decision": "Quarantine all Wang libraries. Do not relabel or reassign gene vectors.",
+      "sample_count": 12,
+      "samples_with_top_gene_mismatch": [
+        "GSM8064219",
+        "GSM8064220",
+        "GSM8064221",
+        "GSM8064222",
+        "GSM8064223",
+        "GSM8064224",
+        "GSM8064225",
+        "GSM8064226",
+        "GSM8064227",
+        "GSM8064228",
+        "GSM8064229"
+      ],
+      "selected_caf": 58,
+      "top_genes_tested": 240,
+      "unique_other_id_matches": 136
+    }
+  },
+  "trajectory": {
+    "alternate_root_rho": 0.978199875,
+    "checks": {
+      "alternate": true,
+      "connectivity": true,
+      "heldout_direction": true,
+      "omit_bassez_2021": true,
+      "omit_gao_2021": true,
+      "omit_liu_2023": true,
+      "omit_pal_2021": true,
+      "omit_tietscher_2023": true,
+      "patient_support": true,
+      "reverse": false
+    },
+    "connected": 7498,
+    "delta_balance": 0.9697602063339003,
+    "eligible": 75,
+    "expected_same_patient": 0.014528795424989593,
+    "expected_same_study": 0.3120112097475249,
+    "omit_pal_median_balance_change": 0.214241297,
+    "passes": false,
+    "positive": 65,
+    "reversed_root_rho": 0.0406136939,
+    "same_patient": 0.3431848492931448,
+    "same_study": 0.8320458789010403,
+    "sampled": 7498
+  }
+}

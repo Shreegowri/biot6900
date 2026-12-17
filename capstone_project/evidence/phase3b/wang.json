@@ -1,0 +1,88 @@
+{
+  "absent_from_counts": [
+    "CN17_E2"
+  ],
+  "annotated_spots": 96706,
+  "annotated_subarrays": 94,
+  "annotation_matrices": 94,
+  "annotation_vs_registration_fixed": [
+    "CN26_C1",
+    "CN26_D1"
+  ],
+  "count_matrices": 94,
+  "count_sum": 2862167560,
+  "files": {
+    "Clinical.tar": {
+      "bytes": 64000,
+      "md5": "d896e52e7d50742e9e2f8b086058fc9e",
+      "sha256": "f7edeb94ea09dd9bb82acfb5065f81f86b8757443f014bbe63a369b703dad081",
+      "url": "https://zenodo.org/records/14204217/files/Clinical.tar?download=1"
+    },
+    "README.md": {
+      "bytes": 8848,
+      "md5": "8c23dcc8d83ba542bdf1f3579c4600ba",
+      "sha256": "c0f6d436d10fb70d86b488b60e6b5d9c44723d1d2c7d8dfc5c95df35330aaf7f",
+      "url": "https://zenodo.org/records/14204217/files/README.md?download=1"
+    },
+    "Robjects.tar": {
+      "bytes": 3303393280,
+      "md5": "838906abd71d3711a919488a11bcd431",
+      "sha256": "a8e6b34dc8a1af821ad2dab1956861de2d7330f5c62ffcc8eccb13b2531806a0",
+      "url": "https://zenodo.org/records/14204217/files/Robjects.tar?download=1"
+    },
+    "misc.tar": {
+      "bytes": 14337536,
+      "md5": "1ddedb4b3988d6a924fb80072435ac78",
+      "sha256": "be2906967f272a39fdd4673a394d660f2f1e2683b4493c80569039097b70ea51",
+      "url": "https://zenodo.org/records/14204217/files/misc.tar?download=1"
+    }
+  },
+  "genes": {
+    "mapping": {
+      "ambiguous_symbol": 5,
+      "approved_symbol": 32106,
+      "previous_symbol": 1743,
+      "unresolved_symbol": 19428
+    },
+    "missing_by_sample": {
+      "76": [
+        "KRT14"
+      ]
+    },
+    "present_all": 15703,
+    "requested": 35,
+    "union": 53282
+  },
+  "histology_categories": [
+    "Nothing",
+    "Tumor",
+    "Necrosis",
+    "Fat tissue",
+    "Low TIL stroma",
+    "Vessels",
+    "Artefacts",
+    "Lactiferous duct",
+    "High TIL stroma",
+    "in situ",
+    "Lymphoid nodule",
+    "Hole (whitespace)",
+    "Lymphocyte",
+    "Stroma cell",
+    "Nerve",
+    "Heterologous elements",
+    "Acellular stroma",
+    "Tumor region"
+  ],
+  "label_conflicts": [
+    "CN2_C2",
+    "CN2_E2"
+  ],
+  "maximum_spot_count": 168093,
+  "minimum_spot_count": 501,
+  "repeated_local_keys_within_case": 139410,
+  "sample_ids": 94,
+  "source": "Bordet ST TNBC, 10.5281/zenodo.14204217",
+  "spots": 270310,
+  "subarrays_in_counts": 280,
+  "subarrays_registered_in_ids": 281
+}
