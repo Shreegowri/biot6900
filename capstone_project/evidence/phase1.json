@@ -1,0 +1,174 @@
+{
+  "data/derived/atlas/cells.tsv.gz": {
+    "data_lines": 621200,
+    "sha256": "8def2b7365dac72b5c8a6c791d5442618c5f1c85edc048248844823a6208b771"
+  },
+  "data/derived/atlas/genes.tsv": {
+    "data_lines": 37389,
+    "sha256": "25931291af38927494336ea88ca887ca9c9f8eb1b8ff9dfc1b22ac0ccdf0a83a"
+  },
+  "data/derived/atlas/overlap.tsv": {
+    "data_lines": 9453,
+    "sha256": "03f05418fe969475ab653171f338b36354b691e14400347bab3af4e0f0da9fd8"
+  },
+  "data/derived/atlas/patients.tsv": {
+    "data_lines": 137,
+    "sha256": "340f6bb89ef2b1ef3bbaf622cc43adc73f47e775f3ffbd469dac352b825e7e6e"
+  },
+  "data/derived/atlas/repeated_vectors.tsv": {
+    "data_lines": 0,
+    "sha256": "d8f057f270499592fcecd3022740b7596a87b4dbc5623c859370b236c92d04ea"
+  },
+  "data/derived/atlas/source_links.tsv": {
+    "data_lines": 57,
+    "sha256": "d6cadfc869196581e15a227a69268b000635b146ed76e7b391dab56833329940"
+  },
+  "data/derived/atlas/specimens.tsv": {
+    "data_lines": 138,
+    "sha256": "318cfc856cbadad5ecf16b6f35c4f09e8d13f2c08eb28f4995a82b99dd4f8b7f"
+  },
+  "data/derived/atlas/timing.tsv": {
+    "data_lines": 138,
+    "sha256": "d5c52e233c4b27e2f5c8f94e003ad3964da23d5303d1d7e61bbd592bec08ce16"
+  },
+  "data/derived/barcodes/cells.tsv.gz": {
+    "data_lines": 273376,
+    "sha256": "61e20e28a2459a0e836e02bbaa288fe522690ee382a06cdfe9cc3e4fbc0142c5"
+  },
+  "data/derived/barcodes/samples.tsv": {
+    "data_lines": 49,
+    "sha256": "ea855ec798daf39ace63130850ea380e72c9768381fe285a419e8b894ae1ec6f"
+  },
+  "data/derived/crosswalk/anchors.tsv": {
+    "data_lines": 10,
+    "sha256": "7793830051b2ba01969178de0eade83224e56eb27837f06cb35a1f79d963b823"
+  },
+  "data/derived/crosswalk/atlas_features.tsv.gz": {
+    "data_lines": 37389,
+    "sha256": "56512a713b1d32f7c66cde82fd47ede4f90ca3e4e2174753b4122cbe35aca264"
+  },
+  "data/derived/crosswalk/hatzis_features.tsv.gz": {
+    "data_lines": 19923,
+    "sha256": "f306a1d699390e04680888b47d3df56936deacea0f2f718f722739f9b0f9e602"
+  },
+  "data/derived/crosswalk/hgnc_inventory.tsv.gz": {
+    "data_lines": 45601,
+    "sha256": "97186a943d66bbaa91c2c30da92d4ed436f7de3631fe0879b92e1a273930f0a7"
+  },
+  "data/derived/crosswalk/ispy_features.tsv.gz": {
+    "data_lines": 19134,
+    "sha256": "4647840e6f7330b8c67e8dd1873f775741aa3a6d5c078aa87e40b6aad3076977"
+  },
+  "data/derived/crosswalk/label_intersections.tsv": {
+    "data_lines": 45,
+    "sha256": "5d36b8daf67b22cd8341b499af276129d2523d8df716ba5a52d5e07cbbf99c9c"
+  },
+  "data/derived/crosswalk/wu_bulk_features.tsv.gz": {
+    "data_lines": 58387,
+    "sha256": "7e0557d5e68ca17fec4730125ce6a537d3553dfacdbe4b4a78c211aa502e24f9"
+  },
+  "data/derived/crosswalk/wu_cell_links.tsv.gz": {
+    "data_lines": 100064,
+    "sha256": "10859de142197c0c38d35671ecf3cf6dabd34ba06db13ca0f97ee286cf7a7c32"
+  },
+  "data/derived/crosswalk/wu_counts.tsv": {
+    "data_lines": 26,
+    "sha256": "c04e2a2c8a2d842a480a3f34e661d9564df37f5408f2abb0b199cbf217704222"
+  },
+  "data/derived/crosswalk/wu_sc_features.tsv.gz": {
+    "data_lines": 29733,
+    "sha256": "d45081444bb8b5e7cac3f773c8a831590668d269ca120bcd85b89687fe74dba2"
+  },
+  "data/derived/crosswalk/wu_spatial_features.tsv.gz": {
+    "data_lines": 18714,
+    "sha256": "2048835b01d4f0381407e4e029ce9f45e905e64368f9a99be016d1ec5f06f3a2"
+  },
+  "data/derived/hatzis/genes.tsv": {
+    "data_lines": 19923,
+    "sha256": "7e206715f2ff571e0c23e2052d313244877c0d6a2593dda208b17cf2f669d79b"
+  },
+  "data/derived/hatzis/patients.tsv": {
+    "data_lines": 508,
+    "sha256": "db2fdacee6bcc46bf8edb62a0f6bf0617a39a19595b50fd0738f1c31fa445a90"
+  },
+  "data/derived/hatzis/probes.tsv": {
+    "data_lines": 22283,
+    "sha256": "cd998ecd712752506d35b8ddfd3de04e2ac38890f338dc930c951afc25c1849b"
+  },
+  "data/derived/ispy/genes.tsv": {
+    "data_lines": 19134,
+    "sha256": "fb817bfa399589a5c13050d14291f9007386fb1d9d8c2bcdb429bc2b6a170813"
+  },
+  "data/derived/ispy/patients.tsv": {
+    "data_lines": 987,
+    "sha256": "b60236bfc8d330a95d772f6e99ddac690bd08c5ac4eb26f5748228790204a46b"
+  },
+  "data/derived/ispy/profiles.tsv": {
+    "data_lines": 988,
+    "sha256": "c11476d5068dc910f7609e4dde34bf2fd9b0cfb15f3f7b0bd9b7fc6ed6cee22d"
+  },
+  "data/derived/ispy/regimens.tsv": {
+    "data_lines": 14,
+    "sha256": "98abcb6245bea3efe3d6ad8833192493c0ea379711e16218858137d148782b1c"
+  },
+  "data/derived/ispy/source_crosswalk.tsv": {
+    "data_lines": 990,
+    "sha256": "2bb7b7566168f031d710cf750a9ad225e8bfe0c550b165fda75ed59dcb7bf0bd"
+  },
+  "data/derived/similarity/flags.tsv": {
+    "data_lines": 3,
+    "sha256": "b39aa19485719b34b6160d18c7021698326124ab7eabc02ba3f03f50a92c717f"
+  },
+  "data/derived/wu/bulk_genes.tsv.gz": {
+    "data_lines": 58387,
+    "sha256": "3ce8d849ae8d59867d8114bcd27e547b132603e083296b88154e9fddbb2a05c2"
+  },
+  "data/derived/wu/cells.tsv.gz": {
+    "data_lines": 100064,
+    "sha256": "14fc26220536aa20a161653afefca6b58f13217d5b18f6e82a8405d5ffa6473e"
+  },
+  "data/derived/wu/genes.tsv": {
+    "data_lines": 29733,
+    "sha256": "e4036590a6d01614527415ad6e0c90105e590f761e86ab377cccb16715e735d4"
+  },
+  "data/derived/wu/samples.tsv": {
+    "data_lines": 26,
+    "sha256": "a732be6669ad3bb8538db8e624bd29e21a489e580318ed371a7b6cf6d6f3322c"
+  },
+  "data/derived/wu/sections.tsv": {
+    "data_lines": 6,
+    "sha256": "8fa36f4649436159c87119946465b92d31b44047645263f463330a67a3c8b1e1"
+  },
+  "data/derived/wu/spatial_genes.tsv.gz": {
+    "data_lines": 133752,
+    "sha256": "26d0f045f986717bf7dd5c378e02f8cbfcffa2cd1bd63fc1e209098bcb1ac3f6"
+  },
+  "data/derived/wu/spots.tsv.gz": {
+    "data_lines": 15611,
+    "sha256": "817b0de6f74b5bfa715ad9450762eb2eed8290a77f3cba976e8be5fc2a9a802c"
+  },
+  "reports/atlas.json": {
+    "sha256": "309450035d661b00c3b1d44119bb900e6eed853015518df7712cd46cbd60c916"
+  },
+  "reports/barcodes.json": {
+    "sha256": "ca125cf0a6a399c36be6b3f81cd27945523dcd011a409b13fadd05e44d9a162b"
+  },
+  "reports/crosswalk.json": {
+    "sha256": "903d5e69dfa92b0d07c0c0aaec173123e406c5399d90016a0df6c2d7e398cf09"
+  },
+  "reports/hatzis.json": {
+    "sha256": "6999dd442816e916cc70d1852783a9c76598f71c3362c992dad7d2a4d1000138"
+  },
+  "reports/ispy.json": {
+    "sha256": "08c6f4aa20431617660e61a88595375c7872257ac2199f507c4af2d83d6ffa53"
+  },
+  "reports/similarity.json": {
+    "sha256": "ba946e05769c92f6b8d4633844c681b8cd64a89d196451c6a1e34b99611fbd1d"
+  },
+  "reports/timing.json": {
+    "sha256": "f4d97f26e64134d0a285286a9a589092d51bb1331b0d93f9775624eaca8dbd0e"
+  },
+  "reports/wu.json": {
+    "sha256": "b86db38da97736ad0828b4c8ed4fbafe5619af03ab8be6bbf7a325560431c5fe"
+  }
+}

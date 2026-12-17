@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE25nnn/GSE25066/matrix/GSE25066_series_matrix.txt.gz",
+    "file": "hatzis/GSE25066_series_matrix.txt.gz"
+  },
+  {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE25nnn/GSE25055/matrix/GSE25055_series_matrix.txt.gz",
+    "file": "hatzis/GSE25055_series_matrix.txt.gz"
+  },
+  {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE25nnn/GSE25065/matrix/GSE25065_series_matrix.txt.gz",
+    "file": "hatzis/GSE25065_series_matrix.txt.gz"
+  },
+  {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL96/annot/GPL96.annot.gz",
+    "file": "hatzis/GPL96.annot.gz"
+  }
+]

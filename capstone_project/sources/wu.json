@@ -1,0 +1,33 @@
+[
+  {
+    "file": "wu/41588_2021_911_MOESM4_ESM.xlsx",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-021-00911-1/MediaObjects/41588_2021_911_MOESM4_ESM.xlsx"
+  },
+  {
+    "file": "wu/GSE176078_family.soft.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE176nnn/GSE176078/soft/GSE176078_family.soft.gz"
+  },
+  {
+    "file": "wu/GSE176078_Wu_etal_2021_BRCA_scRNASeq.tar.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE176nnn/GSE176078/suppl/GSE176078_Wu_etal_2021_BRCA_scRNASeq.tar.gz"
+  },
+  {
+    "file": "wu/GSE176078_Wu_etal_2021_bulkRNAseq_raw_counts.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE176nnn/GSE176078/suppl/GSE176078_Wu_etal_2021_bulkRNAseq_raw_counts.txt.gz"
+  },
+  {
+    "file": "wu/metadata.tar.gz",
+    "md5": "1d0b34ead70635c094ac74ac58a88d68",
+    "url": "https://zenodo.org/records/4739739/files/metadata.tar.gz?download=1"
+  },
+  {
+    "file": "wu/filtered_count_matrices.tar.gz",
+    "md5": "ea1220f0606c4d4e9307468fb2d5427a",
+    "url": "https://zenodo.org/records/4739739/files/filtered_count_matrices.tar.gz?download=1"
+  },
+  {
+    "file": "wu/spatial.tar.gz",
+    "md5": "29b02ae433d459d19dc52b75a529e8e9",
+    "url": "https://zenodo.org/records/4739739/files/spatial.tar.gz?download=1"
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "GSM7910992_BC397_Tumor_features.tsv.gz": {
+    "bytes": 318733,
+    "sha256": "647597d79fab0a3b7163afca6eb74d511073c24e2fc1b4ad41f8b423b4bd8cb6",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7910nnn/GSM7910992/suppl/GSM7910992_BC397_Tumor_features.tsv.gz"
+  },
+  "GSM7910992_BC397_Tumor_matrix.mtx.gz": {
+    "bytes": 16622808,
+    "sha256": "eac66f498c6ad9088a88ad6bcaa8c9fd8fb013610ed0eb9fda5ada5bbe5b2bd7",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7910nnn/GSM7910992/suppl/GSM7910992_BC397_Tumor_matrix.mtx.gz"
+  },
+  "GSM8064219_BC17086-12_Tumor_features.tsv.gz": {
+    "bytes": 671945,
+    "sha256": "8a9cbefb3fc5029e8dfd38b66820bd562850d31dd029dd8158e1078b5fc9b9bd",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064219/suppl/GSM8064219_BC17086-12_Tumor_features.tsv.gz"
+  },
+  "GSM8064219_BC17086-12_Tumor_matrix.mtx.gz": {
+    "bytes": 36272806,
+    "sha256": "1faabb9d60a27c4a6ba80d3c5f4bfb682151afe2fef9a9cc17b744a4b791529c",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064219/suppl/GSM8064219_BC17086-12_Tumor_matrix.mtx.gz"
+  },
+  "GSM8064220_BC17086-24_Tumor_features.tsv.gz": {
+    "bytes": 671904,
+    "sha256": "fbd183b5bc053f1ca4dab60a02eacb05ad58e3e552804a5b019758e4292725bd",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064220/suppl/GSM8064220_BC17086-24_Tumor_features.tsv.gz"
+  },
+  "GSM8064220_BC17086-24_Tumor_matrix.mtx.gz": {
+    "bytes": 35450936,
+    "sha256": "d149636f9fbbc3456570182ebb3569eb856660247f6f82529d1fb470feab3d73",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064220/suppl/GSM8064220_BC17086-24_Tumor_matrix.mtx.gz"
+  },
+  "GSM8064221_BC17086-25_Tumor_features.tsv.gz": {
+    "bytes": 671945,
+    "sha256": "073e4139d1bc4744d930ba4dd37b2548e36871ce9b40b22873328dfec2695cc3",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064221/suppl/GSM8064221_BC17086-25_Tumor_features.tsv.gz"
+  },
+  "GSM8064221_BC17086-25_Tumor_matrix.mtx.gz": {
+    "bytes": 49165025,
+    "sha256": "4bd564ea63ad7f2bd13112eccd7063d9b35dda5b859cdcede32594fa0d52307f",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064221/suppl/GSM8064221_BC17086-25_Tumor_matrix.mtx.gz"
+  },
+  "GSM8064222_BC17086-35_Tumor_features.tsv.gz": {
+    "bytes": 333873,
+    "sha256": "0544593ce512efbf091010a5eb2a940ea55e305d224f2c972cbe7f9187758d4d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064222/suppl/GSM8064222_BC17086-35_Tumor_features.tsv.gz"
+  },
+  "GSM8064222_BC17086-35_Tumor_matrix.mtx.gz": {
+    "bytes": 21914702,
+    "sha256": "7599ecee9c81e64b3a9df939f0fd3591211d93a457cb9151737024b5089afe48",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064222/suppl/GSM8064222_BC17086-35_Tumor_matrix.mtx.gz"
+  },
+  "GSM8064223_BC258_Tumor_features.tsv.gz": {
+    "bytes": 310002,
+    "sha256": "d71fe2dac5af43e129bb57c0c68e089bcb5cac404f23f84e8fd1f55191507611",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064223/suppl/GSM8064223_BC258_Tumor_features.tsv.gz"
+  },
+  "GSM8064223_BC258_Tumor_matrix.mtx.gz": {
+    "bytes": 4142018,
+    "sha256": "ead6ae262936a8427c06c436b851a0d058a75092a62a32802ab41f9d44a4b050",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064223/suppl/GSM8064223_BC258_Tumor_matrix.mtx.gz"
+  },
+  "GSM8064224_BC302_Tumor_features.tsv.gz": {
+    "bytes": 333873,
+    "sha256": "9f1fd560bc91c02e21e69bdd7aa2204729658e29d1d53a154ed7a14b150b6ba8",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064224/suppl/GSM8064224_BC302_Tumor_features.tsv.gz"
+  },
+  "GSM8064224_BC302_Tumor_matrix.mtx.gz": {
+    "bytes": 52350282,
+    "sha256": "54e80214e995906ccae70322778028823a3d837d128b0eb7d79083795449d62d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064224/suppl/GSM8064224_BC302_Tumor_matrix.mtx.gz"
+  },
+  "GSM8064225_BC394_Tumor_features.tsv.gz": {
+    "bytes": 310263,
+    "sha256": "740d63919bc1d230f41351985cfcaf7e24ac5c3e5d5d4f993e913737f5b00b02",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064225/suppl/GSM8064225_BC394_Tumor_features.tsv.gz"
+  },
+  "GSM8064225_BC394_Tumor_matrix.mtx.gz": {
+    "bytes": 39764755,
+    "sha256": "40fd09254567e5766f9e3c336c05c8a830726a7a29546d313375fa00869d228b",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064225/suppl/GSM8064225_BC394_Tumor_matrix.mtx.gz"
+  },
+  "GSM8064226_BC397_Tumor_features.tsv.gz": {
+    "bytes": 333873,
+    "sha256": "231bd5e892629013e42244a9b07bb65efa2654c0e1729d3cc6c78d705828b5ea",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064226/suppl/GSM8064226_BC397_Tumor_features.tsv.gz"
+  },
+  "GSM8064226_BC397_Tumor_matrix.mtx.gz": {
+    "bytes": 18756753,
+    "sha256": "47dd23ab5b7ca6aec67a96f49c064cc4b58fe26ce8092aa577a175eabffcb457",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064226/suppl/GSM8064226_BC397_Tumor_matrix.mtx.gz"
+  },
+  "GSM8064227_BC401_Tumor_features.tsv.gz": {
+    "bytes": 310389,
+    "sha256": "fc7235844fb3c20c5e4da4ee9e33152f73cec125ab4716aa768703da009bb072",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064227/suppl/GSM8064227_BC401_Tumor_features.tsv.gz"
+  },
+  "GSM8064227_BC401_Tumor_matrix.mtx.gz": {
+    "bytes": 71503573,
+    "sha256": "687720a9d3dab47962bf17c902b17e28f0570677b2f1ccbf610678e1f16d6b00",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064227/suppl/GSM8064227_BC401_Tumor_matrix.mtx.gz"
+  },
+  "GSM8064228_BC419_Tumor_features.tsv.gz": {
+    "bytes": 333873,
+    "sha256": "4b7f1ff36976c4357f0fed575684bf9829da0dcd3aec013f1147d1911a582fd3",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064228/suppl/GSM8064228_BC419_Tumor_features.tsv.gz"
+  },
+  "GSM8064228_BC419_Tumor_matrix.mtx.gz": {
+    "bytes": 36557977,
+    "sha256": "7993072cdacc6e080373f1e4cdfd142efe8e1fffa47770e1cdb892f84aed7e27",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064228/suppl/GSM8064228_BC419_Tumor_matrix.mtx.gz"
+  },
+  "GSM8064229_BC428_Tumor_features.tsv.gz": {
+    "bytes": 333873,
+    "sha256": "d973b224691bed7791187e4fc69a17357de48796ff6ad310c90e2fbe9cd5f823",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064229/suppl/GSM8064229_BC428_Tumor_features.tsv.gz"
+  },
+  "GSM8064229_BC428_Tumor_matrix.mtx.gz": {
+    "bytes": 28897959,
+    "sha256": "29cd8a21ddae6eebfbfc9ca7193d25b96cd37f24ff650022607796fb14309ce9",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8064nnn/GSM8064229/suppl/GSM8064229_BC428_Tumor_matrix.mtx.gz"
+  }
+}

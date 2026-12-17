@@ -1,0 +1,62 @@
+{
+  "MOESM3.xlsx": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11599601.1/41467_2024_54145_MOESM3_ESM.xlsx",
+    "bytes": 30651,
+    "sha256": "5610b54974df05e9f7c840cf09949eea15428a39c6e8b89eed874b9b47fe29bb"
+  },
+  "MOESM4.xlsx": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11599601.1/41467_2024_54145_MOESM4_ESM.xlsx",
+    "bytes": 26901,
+    "sha256": "c12c3cc1ad701a79804d69de78152af3a283668d880de9b0722d0be963feb99c"
+  },
+  "MOESM5.xlsx": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11599601.1/41467_2024_54145_MOESM5_ESM.xlsx",
+    "bytes": 54367,
+    "sha256": "18693780caf041114f952d91527dfa04eab1d88784d1e9ee164c1aec0cb45218"
+  },
+  "43018_2024_773_MOESM2_ESM.xlsx": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11584403.1/43018_2024_773_MOESM2_ESM.xlsx",
+    "bytes": 15009985,
+    "sha256": "9902f8cfee09d4c9d56a55ca32fa0ef5694ff64654b422d12d1fffaa4dc5ff4d"
+  },
+  "processed_syn_data.json.gz": {
+    "url": "https://raw.githubusercontent.com/ncihtan/htan-portal/4296b47a95075c56f46758ad7c78697383bf54d1/public/processed_syn_data.json.gz",
+    "bytes": 11410881,
+    "sha256": "03eccb001fac4192a51429de8f207a715a3a3885231d05f208415fbc0f42de66"
+  },
+  "publications_manifest_all.json": {
+    "url": "https://raw.githubusercontent.com/ncihtan/htan-portal/4296b47a95075c56f46758ad7c78697383bf54d1/data/publications_manifest_all.json",
+    "bytes": 4048955,
+    "sha256": "ff73d417df566243cb1b9f807203cbe3c37639ec0ed0e025882cc80e7ba0bff7"
+  },
+  "41467_2025_66659_MOESM3_ESM.xlsx": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12663104.1/41467_2025_66659_MOESM3_ESM.xlsx",
+    "bytes": 33377516,
+    "sha256": "d1c4e6d4dc265b2acda8df50019fdeddf0f030170425be71ae34a433ae650c1e"
+  },
+  "41467_2025_66667_MOESM4_ESM.xlsx": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12663207.1/41467_2025_66667_MOESM4_ESM.xlsx",
+    "bytes": 131258,
+    "sha256": "ad44587bc75c05bdef7debbf0cf4546ffe513ea35920a732f7b6cca5016bf490"
+  },
+  "41467_2025_66667_MOESM5_ESM.xlsx": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12663207.1/41467_2025_66667_MOESM5_ESM.xlsx",
+    "bytes": 23205276,
+    "sha256": "3f3e73f7c5d2e306d8306f795b79945506f929b539c5e5ea3c33b13a88313281"
+  },
+  "41467_2025_66667_MOESM8_ESM.xlsx": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12663207.1/41467_2025_66667_MOESM8_ESM.xlsx",
+    "bytes": 32114,
+    "sha256": "ea66b3cc66907a64ac3128f3b3e61877170e1f59a5761ff22e00afa9857c31d7"
+  },
+  "2_Transcriptomic_landscape.ipynb": {
+    "url": "https://raw.githubusercontent.com/jingxinfu/primary_hr_brca_io_treated_genomic_analysis/47df08caff61c4a86c7df9c7924d2b3322cd41c2/notebooks/2_Transcriptomic_landscape%20of%20the%20trial%20population.ipynb",
+    "bytes": 806044,
+    "sha256": "d2fef460b7262e078107d07bc27d72416358188cf45cc4dbe9d40e720d223f74"
+  },
+  "1_Genomic_landscape.ipynb": {
+    "url": "https://raw.githubusercontent.com/jingxinfu/primary_hr_brca_io_treated_genomic_analysis/47df08caff61c4a86c7df9c7924d2b3322cd41c2/notebooks/1_Genomic%20landscape%20of%20the%20trial%20population.ipynb",
+    "bytes": 316248,
+    "sha256": "84afa0fd565ed0f2f5e20ab63451a6d42afd7a5b7c1f23445447df5b10884040"
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "discovery": {
+    "both_states": 63,
+    "by_minimum_caf": {
+      "1": {
+        "both_states": 63,
+        "groups": 83
+      },
+      "100": {
+        "both_states": 46,
+        "groups": 54
+      },
+      "20": {
+        "both_states": 61,
+        "groups": 77
+      },
+      "50": {
+        "both_states": 54,
+        "groups": 65
+      }
+    },
+    "caf": 30646,
+    "cells": 448116,
+    "groups": 92
+  },
+  "discovery_by_study": {
+    "bassez_2021": {
+      "both_states": 27,
+      "by_minimum_caf": {
+        "1": {
+          "both_states": 27,
+          "groups": 31
+        },
+        "100": {
+          "both_states": 19,
+          "groups": 20
+        },
+        "20": {
+          "both_states": 26,
+          "groups": 30
+        },
+        "50": {
+          "both_states": 22,
+          "groups": 24
+        }
+      },
+      "caf": 9050,
+      "cells": 78549,
+      "groups": 31
+    },
+    "gao_2021": {
+      "both_states": 0,
+      "by_minimum_caf": {
+        "1": {
+          "both_states": 0,
+          "groups": 2
+        },
+        "100": {
+          "both_states": 0,
+          "groups": 1
+        },
+        "20": {
+          "both_states": 0,
+          "groups": 2
+        },
+        "50": {
+          "both_states": 0,
+          "groups": 1
+        }
+      },
+      "caf": 273,
+      "cells": 2541,
+      "groups": 3
+    },
+    "liu_2023": {
+      "both_states": 4,
+      "by_minimum_caf": {
+        "1": {
+          "both_states": 4,
+          "groups": 4
+        },
+        "100": {
+          "both_states": 3,
+          "groups": 3
+        },
+        "20": {
+          "both_states": 4,
+          "groups": 4
+        },
+        "50": {
+          "both_states": 4,
+          "groups": 4
+        }
+      },
+      "caf": 909,
+      "cells": 27490,
+      "groups": 4
+    },
+    "pal_2021": {
+      "both_states": 21,
+      "by_minimum_caf": {
+        "1": {
+          "both_states": 21,
+          "groups": 31
+        },
+        "100": {
+          "both_states": 13,
+          "groups": 19
+        },
+        "20": {
+          "both_states": 20,
+          "groups": 29
+        },
+        "50": {
+          "both_states": 17,
+          "groups": 24
+        }
+      },
+      "caf": 11753,
+      "cells": 224823,
+      "groups": 32
+    },
+    "tietscher_2023": {
+      "both_states": 11,
+      "by_minimum_caf": {
+        "1": {
+          "both_states": 11,
+          "groups": 11
+        },
+        "100": {
+          "both_states": 11,
+          "groups": 11
+        },
+        "20": {
+          "both_states": 11,
+          "groups": 11
+        },
+        "50": {
+          "both_states": 11,
+          "groups": 11
+        }
+      },
+      "caf": 8589,
+      "cells": 87825,
+      "groups": 11
+    },
+    "wang_2024": {
+      "both_states": 0,
+      "by_minimum_caf": {
+        "1": {
+          "both_states": 0,
+          "groups": 4
+        },
+        "100": {
+          "both_states": 0,
+          "groups": 0
+        },
+        "20": {
+          "both_states": 0,
+          "groups": 1
+        },
+        "50": {
+          "both_states": 0,
+          "groups": 1
+        }
+      },
+      "caf": 72,
+      "cells": 26888,
+      "groups": 11
+    }
+  },
+  "hatzis_mixed_sensitivity": {
+    "non_pcr": 137,
+    "patients": 178,
+    "pcr": 41
+  },
+  "hatzis_preop": {
+    "non_pcr": 235,
+    "patients": 287,
+    "pcr": 52
+  },
+  "ispy2": {
+    "non_pcr": 668,
+    "patients": 987,
+    "pcr": 319
+  },
+  "ispy2_subgroups": {
+    "HR+/HER2+": {
+      "non_pcr": 99,
+      "patients": 156,
+      "pcr": 57
+    },
+    "HR+/HER2-": {
+      "non_pcr": 315,
+      "patients": 379,
+      "pcr": 64
+    },
+    "HR-/HER2+": {
+      "non_pcr": 33,
+      "patients": 89,
+      "pcr": 56
+    },
+    "HR-/HER2-": {
+      "non_pcr": 221,
+      "patients": 363,
+      "pcr": 142
+    }
+  },
+  "wu_naive_pairs_by_minimum_caf": {
+    "1": 19,
+    "100": 15,
+    "20": 17,
+    "50": 15
+  }
+}

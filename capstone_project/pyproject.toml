@@ -1,0 +1,27 @@
+[project]
+name = "breast-fibroblast-capstone"
+version = "0.1.0"
+description = "Breast cancer cell atlas, spatial RNA analysis and prediction of pathologic complete response"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "h5py==3.14.0",
+    "numpy==2.2.6",
+    "pandas==2.3.3",
+    "scipy==1.16.3",
+    "requests==2.32.5",
+    "openpyxl==3.1.5",
+    "pytest==8.4.2",
+    "anndata==0.12.6",
+    "zarr==2.18.7",
+    "numcodecs==0.15.1",
+    "scanpy==1.11.5",
+    "scikit-learn==1.7.2",
+    "statsmodels==0.14.5",
+    "xgboost==3.1.2",
+    "rdata==1.0.0",
+]
+[tool.uv]
+package = false
+[tool.pytest.ini_options]
+testpaths = ["tests", "phase7"]
+pythonpath = ["."]

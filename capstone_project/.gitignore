@@ -1,0 +1,26 @@
+# Track only analysis code, source manifests and reference results by default.
+*
+!/.gitignore
+!/.gitattributes
+!/.python-version
+!/README.md
+!/requirements.txt
+!/pyproject.toml
+!/uv.lock
+!/audit/
+!/phase*/
+!/tests/
+!/figures/
+!/sources/
+!/evidence/
+!/audit/*.py
+!/phase*/*.py
+!/tests/*.py
+!/figures/*.py
+!/figures/atlas_grid.tsv
+!/sources/*.json
+!/evidence/**/
+!/evidence/**/*.json
+!/evidence/**/*.tsv
+__pycache__/
+.pytest_cache/

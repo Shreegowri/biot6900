@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9951304.1/ADVS-10-2205395-s008.xlsx",
+    "file": "clinical/liu_S1.xlsx"
+  },
+  {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8167363.1/EMBJ-40-e107333-s003.xlsx",
+    "file": "clinical/pal_EV4.xlsx"
+  },
+  {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9822999.1/41467_2022_35238_MOESM4_ESM.xlsx",
+    "file": "clinical/tietscher_S1.xlsx"
+  },
+  {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10904200.1/mmc1.xlsx",
+    "file": "clinical/wang_S1.xlsx"
+  }
+]
